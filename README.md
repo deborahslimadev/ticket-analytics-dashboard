@@ -12,7 +12,7 @@ The project focuses on transforming raw data into actionable insights through da
 ![Dashboard Cover](images/capa.png)
 
 ### Overview
-![Overview Dashboard]
+![Overview Dashboard](images/visao-geral.png)
 
 ### Diagnosis
 ![Diagnostic Dashboard](images/diagnostico.png)
