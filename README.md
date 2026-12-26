@@ -40,7 +40,7 @@ The project focuses on transforming raw data into actionable insights through da
 ticket-analytics-dashboard/
 ├── dashboard/
 │   ├── Ticket-Analytics.pbix
-│   └── Ticket-Analytics.pdf
+│   └── Ticket_Analytics.pdf
 ├── data/
 ├── images/
 └── README.md
@@ -52,6 +52,6 @@ This project uses synthetic data generated with Python for portfolio and educati
 
 ## Author
 
-**Data Analytics Portfolio Project**
+**Déborah Lima**
 
 [LinkedIn](https://www.linkedin.com/in/deborahslima) | [GitHub](https://github.com/deborahslimadev)
