@@ -17,6 +17,12 @@ The project focuses on transforming raw data into actionable insights through da
 ### Diagnosis
 ![Diagnostic Dashboard](images/diagnostico.png)
 
+## Key findings (synthetic data, 2025)
+
+- **Repair drives demand:** 170 of 282 tickets (60%).
+- **A significant share is unresolved:** 109 tickets (39%) are still open, in progress or waiting on the customer.
+- **Offenders are concentrated:** the top 5 account for 78% of the 111 tickets with a mapped offender. Signal instability during voice calls ranks first, with 32. The other 171 tickets have no mapped offender yet.
+
 ## Key Analyses
 
 - **Ticket Volume:** Monthly distribution and overall ticket trends.
